@@ -1,0 +1,1 @@
+![clavier](http://mygaming.co.za/news/wp-content/uploads/2013/01/Gaming-Laptops-Hardware-Feature.jpg)
