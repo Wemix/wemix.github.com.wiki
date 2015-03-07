@@ -1,0 +1,1 @@
+![](http://www.aveclesaidants.fr/wp-content/uploads/2010/10/etreaidantettravailler.jpg)
