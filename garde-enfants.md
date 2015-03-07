@@ -1,0 +1,1 @@
+![](http://media.strasbourg.eu/alfresco/d/d/workspace/SpacesStore/fa90d74f-8d9f-438d-a80a-c068d2720808/accueil-familial-istockphoto.jpg)
